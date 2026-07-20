@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest an improvement to EnClip.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: Describe the need without including sensitive clipboard contents.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: security
+    attributes:
+      label: Security and privacy considerations
+      description: Consider permissions, plaintext exposure, storage, authentication, and abuse cases.
+    validations:
+      required: true
